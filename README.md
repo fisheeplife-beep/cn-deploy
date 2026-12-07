@@ -31,6 +31,7 @@
 | [getarcaneapp/arcane](https://github.com/getarcaneapp/arcane) | [cn-deploy-arcane](https://github.com/fisheeplife-beep/cn-deploy-arcane) | 钉 v3.0.1 / Manager digest sha256:80a2f71c60bc（GHCR=Docker Hub=Quay）：网络探针 + 多注册表索引（含旧别名 `:latest` 冻在 v2.17.3）+ 浅克隆已实测；**Compose 起栈、v2→v3 真实迁移、远程 Agent、反代 WebSocket 未验证**（作者机无 Docker） |
 | [Tracer-Cloud/opensre](https://github.com/Tracer-Cloud/opensre) | [cn-deploy-opensre](https://github.com/fisheeplife-beep/cn-deploy-opensre) | 钉 v0.1.2026.11.21：网络探针 + Release 资产校验 + GHCR `:latest` 冻在 0.1.2026.7.28 + 浅克隆 + **CLI --version / account status 已实测**；**Compose 起栈与 `/health`、真实模型对话未验证**（作者机无 Docker；官方 web 默认听 0.0.0.0，脚本拒绝在宿主机启动） |
 | [garrytan/gbrain](https://github.com/garrytan/gbrain) | [cn-deploy-gbrain](https://github.com/fisheeplife-beep/cn-deploy-gbrain) | 钉 v0.60.789.0（当日 `stable` 指向同一 commit）：网络探针 + Release 资产校验 + 无官方镜像 + 浅克隆 + **CLI --version / 无密钥 PGLite init / doctor / 关键词检索 / 回环 `/health` 已实测**；**OpenClaw 全链路、嵌入与托管 gbrain.io 未验证**（作者机无 Docker） |
+| [jesdga95/basalt](https://github.com/jesdga95/basalt) | [cn-deploy-basalt](https://github.com/fisheeplife-beep/cn-deploy-basalt) | 钉 v0.7.1：网络探针 + 三平台 Release 资产校验 + 无官方镜像 + 浅克隆 + **linux-x64 解压 / basalt-probe --help / 默认 127.0.0.1 已实测**；**Windows 本机解压、CUDA/`basalt --version`、RTX 5060 Ti GPU 冒烟与真实对话未验证**（作者机无 Docker、无 NVIDIA/CUDA 13） |
 
 ## AI短剧
 
