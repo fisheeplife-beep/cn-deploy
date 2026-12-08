@@ -32,6 +32,7 @@
 | [Tracer-Cloud/opensre](https://github.com/Tracer-Cloud/opensre) | [cn-deploy-opensre](https://github.com/fisheeplife-beep/cn-deploy-opensre) | 钉 v0.1.2026.11.21：网络探针 + Release 资产校验 + GHCR `:latest` 冻在 0.1.2026.7.28 + 浅克隆 + **CLI --version / account status 已实测**；**Compose 起栈与 `/health`、真实模型对话未验证**（作者机无 Docker；官方 web 默认听 0.0.0.0，脚本拒绝在宿主机启动） |
 | [garrytan/gbrain](https://github.com/garrytan/gbrain) | [cn-deploy-gbrain](https://github.com/fisheeplife-beep/cn-deploy-gbrain) | 钉 v0.60.789.0（当日 `stable` 指向同一 commit）：网络探针 + Release 资产校验 + 无官方镜像 + 浅克隆 + **CLI --version / 无密钥 PGLite init / doctor / 关键词检索 / 回环 `/health` 已实测**；**OpenClaw 全链路、嵌入与托管 gbrain.io 未验证**（作者机无 Docker） |
 | [jesdga95/basalt](https://github.com/jesdga95/basalt) | [cn-deploy-basalt](https://github.com/fisheeplife-beep/cn-deploy-basalt) | 钉 v0.7.1：网络探针 + 三平台 Release 资产校验 + 无官方镜像 + 浅克隆 + **linux-x64 解压 / basalt-probe --help / 默认 127.0.0.1 已实测**；**Windows 本机解压、CUDA/`basalt --version`、RTX 5060 Ti GPU 冒烟与真实对话未验证**（作者机无 Docker、无 NVIDIA/CUDA 13） |
+| [magnitudedev/magnitude](https://github.com/magnitudedev/magnitude) | [cn-deploy-magnitude](https://github.com/fisheeplife-beep/cn-deploy-magnitude) | 钉 @magnitudedev/cli@0.3.20：网络探针 + Release 资产校验 + Docker digest（HTTP）+ 浅克隆 + **Linux CLI-only `--version` / `serve` 回环 `/` 与 `/inference/v1/models` 已实测**；**Windows 安装包执行、Docker pull/Compose、RTX 5060 Ti GPU 冒烟与真实对话未验证**（作者机无 Docker、无 NVIDIA） |
 
 ## AI短剧
 
