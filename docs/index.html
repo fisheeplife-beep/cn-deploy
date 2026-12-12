@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>cn-deploy · 中文可跟做部署指南合集</title>
+<meta name="description" content="GitHub 热门工具的中文可跟做部署配套索引，以及本地推理引擎选型工具 local-engine-picker。">
+<style>
+body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;max-width:860px;margin:2rem auto;padding:0 1rem;line-height:1.65;color:#1f2328}
+a{color:#0969da}code{background:#f6f8fa;padding:.1em .35em;border-radius:4px}
+table{border-collapse:collapse;width:100%;margin:.5rem 0 1.5rem}th,td{border:1px solid #d0d7de;padding:.4rem .6rem;text-align:left;vertical-align:top}th{background:#f6f8fa}
+.note{background:#fff8c5;border:1px solid #d4a72c66;border-radius:6px;padding:.6rem .9rem}
+footer{color:#656d76;font-size:.9em;margin-top:2rem;border-top:1px solid #d0d7de;padding-top:.8rem}
+</style>
+</head>
+<body>
+<h1>cn-deploy</h1>
+<p>GitHub 热门工具的<strong>中文可跟做部署</strong>配套开源仓索引：实测步骤、脚本和国内网络说明。各配套仓均为独立项目，<strong>不是</strong>上游官方文档。</p>
+
+<h2>系列入口</h2>
+<ul>
+<li><a href="https://github.com/fisheeplife-beep/cn-deploy">cn-deploy</a> — 系列索引仓（完整列表与验证状态）</li>
+<li><a href="https://github.com/fisheeplife-beep/fisheeplife-beep">账号介绍页</a></li>
+</ul>
+
+<h2>工具</h2>
+<table>
+<tr><th>仓库</th><th>用途</th></tr>
+<tr><td><a href="https://github.com/fisheeplife-beep/local-engine-picker">local-engine-picker</a></td><td>按操作系统 / 显卡比较本地推理引擎 Basalt、Magnitude、TensorFold、Strata，给出钉版和过时命令警告（原创 Python CLI，MIT）</td></tr>
+<tr><td><a href="https://github.com/fisheeplife-beep/cn-deploy-doctor">cn-deploy-doctor</a></td><td>国内环境部署体检（Docker / 网络 / 镜像 / GPU / 端口）</td></tr>
+<tr><td><a href="https://github.com/fisheeplife-beep/trending-gap-radar">trending-gap-radar</a></td><td>热门仓中文部署资料缺口选题雷达</td></tr>
+</table>
+
+<h3>local-engine-picker 快速试用</h3>
+<pre><code>git clone https://github.com/fisheeplife-beep/local-engine-picker.git
+cd local-engine-picker
+python3 -m local_engine_picker --os windows --gpu "RTX 5060 Ti" --vram 16 --arch x86_64 --no-auto</code></pre>
+<p class="note">验证边界：作者验证机为 Linux x86_64，无 NVIDIA GPU、无 Docker。GPU 加载、Windows 安装包实机执行、Docker 起栈均<strong>未验证</strong>。钉版以工具 README 的复核日期为准，安装前请再对上游 Release。</p>
+
+<h2>本地推理引擎配套</h2>
+<table>
+<tr><th>上游</th><th>配套仓</th></tr>
+<tr><td><a href="https://github.com/jesdga95/basalt">jesdga95/basalt</a></td><td><a href="https://github.com/fisheeplife-beep/cn-deploy-basalt">cn-deploy-basalt</a></td></tr>
+<tr><td><a href="https://github.com/magnitudedev/magnitude">magnitudedev/magnitude</a></td><td><a href="https://github.com/fisheeplife-beep/cn-deploy-magnitude">cn-deploy-magnitude</a></td></tr>
+</table>
+
+<h2>其他部署配套</h2>
+<ul>
+<li><a href="https://github.com/fisheeplife-beep/cn-deploy-paperclip">cn-deploy-paperclip</a></li>
+<li><a href="https://github.com/fisheeplife-beep/cn-deploy-agent-browser">cn-deploy-agent-browser</a></li>
+<li><a href="https://github.com/fisheeplife-beep/cn-deploy-openmausbot">cn-deploy-openmausbot</a></li>
+<li><a href="https://github.com/fisheeplife-beep/cn-deploy-lightpanda">cn-deploy-lightpanda</a></li>
+<li><a href="https://github.com/fisheeplife-beep/cn-deploy-thinkrail">cn-deploy-thinkrail</a></li>
+<li><a href="https://github.com/fisheeplife-beep/cn-deploy-deskcommcrm">cn-deploy-deskcommcrm</a></li>
+<li><a href="https://github.com/fisheeplife-beep/cn-deploy-firecrawl">cn-deploy-firecrawl</a></li>
+<li><a href="https://github.com/fisheeplife-beep/cn-deploy-openclaw">cn-deploy-openclaw</a></li>
+<li><a href="https://github.com/fisheeplife-beep/cn-deploy-n8n">cn-deploy-n8n</a></li>
+<li><a href="https://github.com/fisheeplife-beep/cn-deploy-nvke">cn-deploy-nvke</a></li>
+<li><a href="https://github.com/fisheeplife-beep/cn-deploy-ruview">cn-deploy-ruview</a></li>
+<li><a href="https://github.com/fisheeplife-beep/cn-deploy-codex-security">cn-deploy-codex-security</a></li>
+<li><a href="https://github.com/fisheeplife-beep/cn-deploy-openbot">cn-deploy-openbot</a></li>
+<li><a href="https://github.com/fisheeplife-beep/cn-deploy-arcane">cn-deploy-arcane</a></li>
+<li><a href="https://github.com/fisheeplife-beep/cn-deploy-opensre">cn-deploy-opensre</a></li>
+<li><a href="https://github.com/fisheeplife-beep/cn-deploy-gbrain">cn-deploy-gbrain</a></li>
+</ul>
+
+<h2>AI 短剧</h2>
+<ul>
+<li><a href="https://github.com/fisheeplife-beep/cn-deploy-multitalk">cn-deploy-multitalk</a></li>
+<li><a href="https://github.com/fisheeplife-beep/cn-deploy-infinitetalk">cn-deploy-infinitetalk</a></li>
+<li><a href="https://github.com/fisheeplife-beep/cn-deploy-latentsync">cn-deploy-latentsync</a></li>
+</ul>
+
+<p>每个配套仓的已实测 / 未验证范围，见 <a href="https://github.com/fisheeplife-beep/cn-deploy">cn-deploy 索引</a>。</p>
+
+<footer>本页是个人开源项目索引，与上游项目无隶属关系。本页不收集任何信息，也不使用统计脚本。MIT。</footer>
+</body>
+</html>
