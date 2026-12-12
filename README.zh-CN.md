@@ -2,7 +2,7 @@
 
 中文可跟做部署指南合集（配套开源仓索引）。
 
-上游热门工具缺完整中文部署资料时，这里提供：**实测步骤 + 脚本 + 国内网络说明**。先跑 [cn-deploy-doctor](https://github.com/fisheeplife-beep/cn-deploy-doctor) 体检，再用 [trending-gap-radar](https://github.com/fisheeplife-beep/trending-gap-radar) 找选题。
+上游热门工具缺完整中文部署资料时，这里提供：**实测步骤 + 脚本 + 国内网络说明**。先跑 [cn-deploy-doctor](https://github.com/fisheeplife-beep/cn-deploy-doctor) 体检，再用 [trending-gap-radar](https://github.com/fisheeplife-beep/trending-gap-radar) 找选题；本地推理选型可用 [local-engine-picker](https://github.com/fisheeplife-beep/local-engine-picker)。
 
 ## 工具
 
@@ -10,6 +10,7 @@
 |------|------|
 | [cn-deploy-doctor](https://github.com/fisheeplife-beep/cn-deploy-doctor) | 国内环境部署体检 |
 | [trending-gap-radar](https://github.com/fisheeplife-beep/trending-gap-radar) | 中文部署缺口选题雷达 |
+| [local-engine-picker](https://github.com/fisheeplife-beep/local-engine-picker) | 按系统/显卡推荐本地推理引擎（钉版 + 过时命令） |
 
 ## 部署配套
 
