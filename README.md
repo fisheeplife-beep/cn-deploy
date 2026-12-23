@@ -34,6 +34,7 @@
 | [garrytan/gbrain](https://github.com/garrytan/gbrain) | [cn-deploy-gbrain](https://github.com/fisheeplife-beep/cn-deploy-gbrain) | 钉 v0.60.789.0（当日 `stable` 指向同一 commit）：网络探针 + Release 资产校验 + 无官方镜像 + 浅克隆 + **CLI --version / 无密钥 PGLite init / doctor / 关键词检索 / 回环 `/health` 已实测**；**OpenClaw 全链路、嵌入与托管 gbrain.io 未验证**（作者机无 Docker） |
 | [jesdga95/basalt](https://github.com/jesdga95/basalt) | [cn-deploy-basalt](https://github.com/fisheeplife-beep/cn-deploy-basalt) | 钉 v0.7.1：网络探针 + 三平台 Release 资产校验 + 无官方镜像 + 浅克隆 + **linux-x64 解压 / basalt-probe --help / 默认 127.0.0.1 已实测**；**Windows 本机解压、CUDA/`basalt --version`、RTX 5060 Ti GPU 冒烟与真实对话未验证**（作者机无 Docker、无 NVIDIA/CUDA 13） |
 | [magnitudedev/magnitude](https://github.com/magnitudedev/magnitude) | [cn-deploy-magnitude](https://github.com/fisheeplife-beep/cn-deploy-magnitude) | 钉 @magnitudedev/cli@0.3.20：网络探针 + Release 资产校验 + Docker digest（HTTP）+ 浅克隆 + **Linux CLI-only `--version` / `serve` 回环 `/` 与 `/inference/v1/models` 已实测**；**Windows 安装包执行、Docker pull/Compose、RTX 5060 Ti GPU 冒烟与真实对话未验证**（作者机无 Docker、无 NVIDIA） |
+| [NVIDIA/NOCA](https://github.com/NVIDIA/NOCA) | [cn-deploy-noca](https://github.com/fisheeplife-beep/cn-deploy-noca) | 钉 v0.0.1：网络探针 + Release 资产校验 + ghcr 镜像 digest（HTTP）+ 浅克隆 + 源码构建 + **钉版 install.sh / CLI 命令 / 路由器 127.0.0.1:8090 起停已实测**；**OpenShell 网关、Docker 沙箱、Multipass、SSH 目标、WSL2、模型任务未验证**（作者机无 Docker）；上游 Issue #68 报告 Linux/WSL2 操作端 sandbox link 在 v0.0.1 失败 |
 
 ## AI短剧
 
